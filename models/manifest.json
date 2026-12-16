@@ -1,0 +1,12 @@
+{
+  "adapter_config.json": {
+    "archive_member": "ASSIGNMENT 2 SUBMISSION/lora_adapter/adapter_config.json",
+    "bytes": 1104,
+    "sha256": "066bdf088bb671510bc13689b9f02322d4ca3d3d34633d7e21d71e777901bee5"
+  },
+  "adapter_model.safetensors": {
+    "archive_member": "ASSIGNMENT 2 SUBMISSION/lora_adapter/adapter_model.safetensors",
+    "bytes": 4372840,
+    "sha256": "a480b5b2898477c70773a3666c4abd59a4601b256a827ffcb8efcae927041b59"
+  }
+}

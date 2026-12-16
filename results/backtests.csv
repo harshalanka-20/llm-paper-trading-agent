@@ -1,0 +1,4 @@
+experiment,period,model,return_percent,trades
+Training collection,2026-08-14 to 2026-11-06,Base Qwen,0.26,72
+Comparison,2026-10-12 to 2026-11-06,Base Qwen,-0.12,19
+Comparison,2026-10-12 to 2026-11-06,Qwen + LoRA,0.02,19

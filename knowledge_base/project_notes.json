@@ -1,0 +1,10 @@
+[
+  {"id":"N01","text":"A simulated broker must reject orders for unknown symbols, negative quantities, and insufficient cash."},
+  {"id":"N02","text":"Orders that exceed current holdings are rejected. The educational simulator does not permit short positions."},
+  {"id":"N03","text":"A language model can emit malformed JSON or omit required fields. Validate the structured response and use a safe no-action fallback."},
+  {"id":"N04","text":"Hybrid retrieval blends lexical BM25 relevance and embedding cosine similarity. FAISS retrieves nearest normalized vectors."},
+  {"id":"N05","text":"Historical training and evaluation windows should be disjoint for evidence of generalization. Check timestamps and leakage."},
+  {"id":"N06","text":"The original project recorded delayed equity changes as reflection labels. Short-horizon profit does not prove decision quality."},
+  {"id":"N07","text":"Paper orders are not real transactions. Differences between paper execution and real fills can affect comparisons."},
+  {"id":"N08","text":"A LoRA adapter changes a small set of parameters while the base language model remains frozen. Verify weights before loading."}
+]
